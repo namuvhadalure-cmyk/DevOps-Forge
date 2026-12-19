@@ -1,0 +1,316 @@
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.70 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.68 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.08 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.70 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.08 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.71 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.75 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.08 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.73 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.12 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.69 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.08 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.69 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.14 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.66 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.11 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+  File "/home/namrata/Deveops_Practice/Python_automation/web.py", line 46
+    print(f"\nInvalid URL: {url}")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 45
+  File "/home/namrata/Deveops_Practice/Python_automation/web.py", line 48
+    	save_to_csv(url, "N/A", 0, "INVALID URL")
+    ^
+TabError: inconsistent use of tabs and spaces in indentation
+  File "/home/namrata/Deveops_Practice/Python_automation/web.py", line 73
+    except requests.exceptions.Timeout:
+    ^^^^^^
+SyntaxError: invalid syntax
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.66 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.16 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.92 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.70 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.12 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.70 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.89 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.09 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.76 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.10 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.
+
+Checking 3 websites...
+
+Checking: https://google.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.73 seconds
+
+Checking: https://github.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.11 seconds
+
+Checking: https://example.com
+Result: AVAILABLE
+Status code: 200
+Response time: 0.07 seconds
+
+All website checks completed.

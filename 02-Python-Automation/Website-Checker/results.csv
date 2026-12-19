@@ -1,0 +1,35 @@
+Timestamp,URL,Status Code,Response Time,Result
+2026-11-01 13:36:09,https://google.com,200,0.67,AVAILABLE
+2026-11-01 13:36:10,https://github.com,200,0.09,AVAILABLE
+2026-11-01 13:36:10,https://example.com,200,0.07,AVAILABLE
+2026-11-01 13:37:30,https://google.com,200,0.66,AVAILABLE
+2026-11-01 13:37:30,https://github.com,200,0.12,AVAILABLE
+2026-11-01 13:37:30,https://example.com,200,0.07,AVAILABLE
+2026-11-01 13:40:01,https://google.com,200,0.66,AVAILABLE
+2026-11-01 13:40:02,https://github.com,200,0.11,AVAILABLE
+2026-11-01 13:40:02,https://example.com,200,0.07,AVAILABLE
+2026-11-01 13:59:26,https://google.com,200,0.68,AVAILABLE
+2026-11-01 13:59:26,https://github.com,200,0.09,AVAILABLE
+2026-11-01 13:59:26,https://example.com,200,0.07,AVAILABLE
+2026-11-01 14:00:02,https://google.com,200,0.66,AVAILABLE
+2026-11-01 14:00:02,https://github.com,200,0.16,AVAILABLE
+2026-11-01 14:00:02,https://example.com,200,0.07,AVAILABLE
+2026-11-01 14:04:44,google.comm,N/A,0.00,INVALID URL
+2026-11-01 14:05:03,https://google.com,200,0.92,AVAILABLE
+2026-11-01 14:05:03,https://github.com,200,0.09,AVAILABLE
+2026-11-01 14:05:03,https://example.com,200,0.09,AVAILABLE
+2026-11-01 14:10:02,https://google.com,200,0.70,AVAILABLE
+2026-11-01 14:10:02,https://github.com,200,0.12,AVAILABLE
+2026-11-01 14:10:02,https://example.com,200,0.07,AVAILABLE
+2026-11-01 14:15:02,https://google.com,200,0.70,AVAILABLE
+2026-11-01 14:15:02,https://github.com,200,0.09,AVAILABLE
+2026-11-01 14:15:02,https://example.com,200,0.09,AVAILABLE
+2026-11-01 14:20:02,https://google.com,200,0.89,AVAILABLE
+2026-11-01 14:20:02,https://github.com,200,0.09,AVAILABLE
+2026-11-01 14:20:02,https://example.com,200,0.07,AVAILABLE
+2026-12-19 13:20:02,https://google.com,200,0.76,AVAILABLE
+2026-12-19 13:20:02,https://github.com,200,0.10,AVAILABLE
+2026-12-19 13:20:02,https://example.com,200,0.07,AVAILABLE
+2026-12-19 13:25:02,https://google.com,200,0.73,AVAILABLE
+2026-12-19 13:25:02,https://github.com,200,0.11,AVAILABLE
+2026-12-19 13:25:02,https://example.com,200,0.07,AVAILABLE

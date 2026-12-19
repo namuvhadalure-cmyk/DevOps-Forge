@@ -1,0 +1,126 @@
+URL: https://example.com
+Status code: 200
+Response time: 0.08 seconds
+Reachable: Yes
+
+URL: https://google.com
+Status code: 200
+Response time: 0.29 seconds
+Reachable: Yes
+
+URL: https://github.com
+Status code: 200
+Response time: 0.09 seconds
+Reachable: Yes
+
+URL: https://example.com
+Status code: 200
+Response time: 0.07 seconds
+Reachable: Yes
+
+2026-10-28 14:34:36,305 - WARNING - Invalid URL: google.com
+URL: https://google.com
+Status code: 200
+Response time: 0.45 seconds
+Reachable: Yes
+
+URL: https://github.com
+Status code: 200
+Response time: 0.11 seconds
+Reachable: Yes
+
+URL: https://example.com
+Status code: 200
+Response time: 0.09 seconds
+Reachable: Yes
+
+2026-10-28 14:35:12,895 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.50s
+URL: https://google.com
+Status code: 200
+Response time: 0.46 seconds
+Reachable: Yes
+
+URL: https://github.com
+Status code: 200
+Response time: 0.09 seconds
+Reachable: Yes
+
+URL: https://example.com
+Status code: 200
+Response time: 0.11 seconds
+Reachable: Yes
+
+2026-10-28 14:40:34,732 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.40s
+2026-10-28 14:42:11,312 - INFO - URL=https://example.com/not-found-page | Result=HTTP ERROR | Status=404 | Time=0.12s
+2026-10-28 14:42:36,453 - ERROR - Request failed for https://this-domain-should-not-exist.invalid: HTTPSConnectionPool(host='this-domain-should-not-exist.invalid', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='this-domain-should-not-exist.invalid', port=443): Failed to resolve 'this-domain-should-not-exist.invalid' ([Errno -2] Name or service not known)"))
+2026-10-29 13:11:03,985 - WARNING - Invalid URL: google.com
+2026-10-29 13:12:22,096 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.86s
+2026-10-29 13:12:22,414 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.31s
+2026-10-29 13:12:22,633 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.22s
+2026-10-29 13:18:38,461 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.71s
+2026-10-29 13:18:38,594 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.13s
+2026-10-29 13:18:38,688 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-10-29 13:19:30,590 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.70s
+2026-10-29 13:19:30,702 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.11s
+2026-10-29 13:19:30,795 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-10-29 13:23:20,096 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.68s
+2026-10-29 13:23:20,206 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.11s
+2026-10-29 13:23:20,277 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-10-29 13:25:02,764 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.70s
+2026-10-29 13:25:02,858 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-10-29 13:25:02,951 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-10-29 13:26:32,072 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.68s
+2026-10-29 13:26:32,163 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-10-29 13:26:32,249 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.08s
+2026-10-29 13:30:01,854 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.70s
+2026-10-29 13:30:01,935 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.08s
+2026-10-29 13:30:02,001 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:15:02,871 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.71s
+2026-11-01 13:15:02,961 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 13:15:03,033 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:20:02,066 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.75s
+2026-11-01 13:20:02,152 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.08s
+2026-11-01 13:20:02,222 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:25:02,469 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.73s
+2026-11-01 13:25:02,587 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.12s
+2026-11-01 13:25:02,661 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:30:02,662 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.69s
+2026-11-01 13:30:02,748 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.08s
+2026-11-01 13:30:02,819 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:35:02,792 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.69s
+2026-11-01 13:35:02,931 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.14s
+2026-11-01 13:35:03,001 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:36:09,982 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.67s
+2026-11-01 13:36:10,074 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 13:36:10,145 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:37:30,414 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.66s
+2026-11-01 13:37:30,542 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.12s
+2026-11-01 13:37:30,614 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:40:01,922 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.66s
+2026-11-01 13:40:02,033 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.11s
+2026-11-01 13:40:02,105 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 13:59:26,142 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.68s
+2026-11-01 13:59:26,240 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 13:59:26,311 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 14:00:02,687 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.66s
+2026-11-01 14:00:02,847 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.16s
+2026-11-01 14:00:02,919 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 14:04:44,276 - WARNING - Invalid URL: google.comm
+2026-11-01 14:05:03,149 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.92s
+2026-11-01 14:05:03,244 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 14:05:03,336 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 14:10:02,278 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.70s
+2026-11-01 14:10:02,402 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.12s
+2026-11-01 14:10:02,469 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-11-01 14:15:02,425 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.70s
+2026-11-01 14:15:02,514 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 14:15:02,605 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 14:20:02,810 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.89s
+2026-11-01 14:20:02,903 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.09s
+2026-11-01 14:20:02,971 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-12-19 13:20:02,788 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.76s
+2026-12-19 13:20:02,897 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.10s
+2026-12-19 13:20:02,964 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
+2026-12-19 13:25:02,000 - INFO - URL=https://google.com | Result=AVAILABLE | Status=200 | Time=0.73s
+2026-12-19 13:25:02,109 - INFO - URL=https://github.com | Result=AVAILABLE | Status=200 | Time=0.11s
+2026-12-19 13:25:02,176 - INFO - URL=https://example.com | Result=AVAILABLE | Status=200 | Time=0.07s
